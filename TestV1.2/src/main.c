@@ -92,13 +92,15 @@ static void button_changed(uint32_t button_state, uint32_t has_changed)
 		uint32_t user_button_state = button_state & USER_BUTTON_1;
 		my_lbs_send_button_state_indicate(user_button_state);
 		app_button_state = user_button_state ? true : false;
-
-
+		uint8_t i;
+		for ( i = 0 ; i<=10 ; ++i){
 		printk("Nappi 1 alhaalla\n");
 		struct Measurement m = readADCValue();
-		printk("X = %d\n",m.x);
-		printk("Y= %d\n",m.y);
-		printk("Z= %d\n",m.z);
+		printk("A = %d,x = %d,  y = %d,  z = %d\n",Varialbe,m.x,m.y,m.z);
+
+		//printk("X = %d\n",m.x);
+		//printk("Y= %d\n",m.y);
+		//printk("Z= %d\n",m.z);
 
 		char sensor_value[20];  
 
@@ -111,8 +113,8 @@ static void button_changed(uint32_t button_state, uint32_t has_changed)
 		snprintf(sensor_value, sizeof(sensor_value), "A=%d,Z=%d",Varialbe, m.z);
 		my_lbs_send_sensor_notify(sensor_value);
 	
-		k_sleep(K_MSEC(1000));
-	
+		k_sleep(K_MSEC(500));
+	}
 	}
 
 	if ((has_changed & USER_BUTTON_2) && (button_state & USER_BUTTON_2)) 
