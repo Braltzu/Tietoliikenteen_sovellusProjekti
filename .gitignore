@@ -1,1 +1,7 @@
+build*
+TestV1.2/build*
+TestV1.3/build*
+
+
 TestV1.2/build
+TestV1.3/build
