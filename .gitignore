@@ -1,7 +1,7 @@
 build*
 TestV1.2/build*
 TestV1.3/build*
-
+db_config.txt*
 
 TestV1.2/build
 TestV1.3/build
