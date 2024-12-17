@@ -1,0 +1,91 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:132.0) Gecko/20100101 Firefox/132.0" version="24.8.3">
+  <diagram name="Sivu-1" id="xmG6piQ72CG4FT9iYpfB">
+    <mxGraphModel dx="2314" dy="1152" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="1654" pageHeight="2336" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="VEQ7iOPPanoie6dLH9VO-15" style="edgeStyle=none;curved=1;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;startSize=8;endSize=8;" edge="1" parent="1" source="VEQ7iOPPanoie6dLH9VO-1" target="VEQ7iOPPanoie6dLH9VO-14">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="VEQ7iOPPanoie6dLH9VO-1" value="CSV tieodsto data&lt;br&gt;X,Y,Z" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="-460" y="-157" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="VEQ7iOPPanoie6dLH9VO-4" style="edgeStyle=none;curved=1;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;startSize=8;endSize=8;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="VEQ7iOPPanoie6dLH9VO-2" target="VEQ7iOPPanoie6dLH9VO-14">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="VEQ7iOPPanoie6dLH9VO-2" value="&lt;div&gt;Selvitetään tiedostossa olevat rivi määrät&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="-297" y="-79" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="VEQ7iOPPanoie6dLH9VO-7" style="edgeStyle=none;curved=1;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;startSize=8;endSize=8;" edge="1" parent="1" source="VEQ7iOPPanoie6dLH9VO-5" target="VEQ7iOPPanoie6dLH9VO-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="VEQ7iOPPanoie6dLH9VO-5" value="&lt;div&gt;Arvotaan 6 keskipistettä&lt;/div&gt;&lt;div&gt;0 - 1800&lt;br&gt;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="308" y="-146" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="VEQ7iOPPanoie6dLH9VO-6" value="&lt;div&gt;Tallennetaan ne 6 eri arrayhin&lt;/div&gt;&lt;div&gt;p_x1&lt;/div&gt;&lt;div&gt;p_x2&lt;/div&gt;&lt;div&gt;etc...&lt;br&gt;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="306" y="-41" width="120" height="170" as="geometry" />
+        </mxCell>
+        <mxCell id="VEQ7iOPPanoie6dLH9VO-10" style="edgeStyle=none;curved=1;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;startSize=8;endSize=8;" edge="1" parent="1" source="VEQ7iOPPanoie6dLH9VO-8" target="VEQ7iOPPanoie6dLH9VO-9">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="VEQ7iOPPanoie6dLH9VO-27" style="edgeStyle=none;curved=1;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;startSize=8;endSize=8;" edge="1" parent="1" source="VEQ7iOPPanoie6dLH9VO-8" target="VEQ7iOPPanoie6dLH9VO-26">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="VEQ7iOPPanoie6dLH9VO-8" value="Laskee keskipisteiden ja datapointtien eron" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="-460" y="258" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="VEQ7iOPPanoie6dLH9VO-13" style="edgeStyle=none;curved=1;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;startSize=8;endSize=8;" edge="1" parent="1" source="VEQ7iOPPanoie6dLH9VO-9" target="VEQ7iOPPanoie6dLH9VO-11">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="VEQ7iOPPanoie6dLH9VO-9" value="Lisää datapointit lähiten olevan keskipisteen arrayhin" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="-270" y="258" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="VEQ7iOPPanoie6dLH9VO-24" style="edgeStyle=none;curved=1;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;startSize=8;endSize=8;" edge="1" parent="1" source="VEQ7iOPPanoie6dLH9VO-11" target="VEQ7iOPPanoie6dLH9VO-23">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="VEQ7iOPPanoie6dLH9VO-11" value="datapointit arrayissä plussataan yhteen" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="-93" y="258" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="VEQ7iOPPanoie6dLH9VO-17" style="edgeStyle=none;curved=1;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;startSize=8;endSize=8;" edge="1" parent="1" source="VEQ7iOPPanoie6dLH9VO-14" target="VEQ7iOPPanoie6dLH9VO-16">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="VEQ7iOPPanoie6dLH9VO-14" value="&lt;div&gt;Data tuodaan pihalle ja tallennetaan yhteen isoon arrayhin&lt;/div&gt;" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="-464" y="-41" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="VEQ7iOPPanoie6dLH9VO-18" style="edgeStyle=none;curved=1;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;startSize=8;endSize=8;" edge="1" parent="1" source="VEQ7iOPPanoie6dLH9VO-16" target="VEQ7iOPPanoie6dLH9VO-8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="VEQ7iOPPanoie6dLH9VO-16" value="Skannataan dataa etsien lähimpiä pisteitä" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="-460" y="94" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="VEQ7iOPPanoie6dLH9VO-19" value="&lt;div&gt;visualisoi Data&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="-297" y="6" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="VEQ7iOPPanoie6dLH9VO-22" style="edgeStyle=none;curved=1;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;startSize=8;endSize=8;" edge="1" parent="1" source="VEQ7iOPPanoie6dLH9VO-20" target="VEQ7iOPPanoie6dLH9VO-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="VEQ7iOPPanoie6dLH9VO-20" value="visualisoi arvotut keskipisteet" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="145" y="14" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="VEQ7iOPPanoie6dLH9VO-21" style="edgeStyle=none;curved=1;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.75;entryDx=0;entryDy=0;fontSize=12;startSize=8;endSize=8;" edge="1" parent="1" source="VEQ7iOPPanoie6dLH9VO-19" target="VEQ7iOPPanoie6dLH9VO-14">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="VEQ7iOPPanoie6dLH9VO-28" style="edgeStyle=none;curved=1;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;startSize=8;endSize=8;" edge="1" parent="1" source="VEQ7iOPPanoie6dLH9VO-23" target="VEQ7iOPPanoie6dLH9VO-25">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="VEQ7iOPPanoie6dLH9VO-23" value="arvotaan uudet keskipisteet arrayssä olevan datan avulla" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="-93" y="99" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="VEQ7iOPPanoie6dLH9VO-29" style="edgeStyle=none;curved=1;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.975;entryY=0.633;entryDx=0;entryDy=0;fontSize=12;startSize=8;endSize=8;entryPerimeter=0;" edge="1" parent="1" source="VEQ7iOPPanoie6dLH9VO-25" target="VEQ7iOPPanoie6dLH9VO-16">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="VEQ7iOPPanoie6dLH9VO-25" value="toistetaan niin monta kertaa että Keskipisteet eivät enää liiku" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="-270" y="99" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="VEQ7iOPPanoie6dLH9VO-26" value="JOS joku keskipiste ei voittanut yhtään data pistettä se arvotaan uudelleen" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="-460" y="357" width="120" height="79.5" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
