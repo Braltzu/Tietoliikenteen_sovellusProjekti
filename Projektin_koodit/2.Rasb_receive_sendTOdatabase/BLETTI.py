@@ -2,7 +2,7 @@ import asyncio
 from bleak import BleakClient
 import mysql.connector
 import numpy as np
-address = "D0:89:7D:1E:A1:8B"
+address = "ADDRESS HERE(MAC)"
 characteristic_uuid = "00001526-1212-efde-1523-785feabcd123"
 
 last_received_time = 0
@@ -10,9 +10,9 @@ paska = []
 
 db_connection = mysql.connector.connect(
     host="localhost",    
-    user="root",           
-    password="perkele123",   
-    database="anturi"      
+    user="USER",           
+    password="PASSWORD",   
+    database="DATABASE"      
 )
 
 def notification_handler(sender, data):

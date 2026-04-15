@@ -4,7 +4,7 @@ import mysql.connector
 import numpy as np
 #--------------------------------------------------------------
 #tässä ottaa nRF levyn MAC osoitteen ja yhdistää sen avulla levyyn
-address = "D8:91:2F:85:62:E3"
+address = "MAC Address here"
 #Char_uuid
 characteristic_uuid = "00001526-1212-efde-1523-785feabcd123"
 #--------------------------------------------------------------
@@ -16,9 +16,9 @@ Lahete = []
 # MySQL connection "parameters"
 db_connection = mysql.connector.connect(
     host="localhost",    
-    user="root",           
-    password="kurkkumopo",   
-    database="Sensor"      
+    user="USER",           
+    password="PASSWORD",   
+    database="DATABASE"      
 )
 #-------------------------------------------------
 # käytännössä hakee datan nRF5340 DK levyltä ja samassa koodissa puskee sen etiäppäin ubuntu serverille ja sen sisäiselle tietokannalle
