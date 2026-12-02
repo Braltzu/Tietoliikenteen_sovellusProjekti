@@ -40,7 +40,7 @@ int TheData[3];
 int CM[6][6]= {0};
 int RandoData[6][100][3];
 
-                                 // tulostetaan Confusion matrix??!
+                                 // tulostetaan Confusion matrix
 void printConfusionMatrix(void)
 {
 	printk("Confusion matrix = \n");

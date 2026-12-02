@@ -1,4 +1,4 @@
 host=localhost
-user=dataa
-password=kurkkumopo
-database=anturi
+user=USER
+password=PASSWORD
+database=DATABASE
